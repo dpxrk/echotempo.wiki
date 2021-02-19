@@ -1,4 +1,4 @@
-# MVP Feature List
+
 ## 1. Hosting on Heroku
    * Hosted on a live link that never sleeps
 ## 2. New Account Creation, Login, and Guest/Demo Login
