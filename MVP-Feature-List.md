@@ -7,6 +7,9 @@
    * Demo users can not use certain features (commenting, liking, listen to full track)
 ## 3. Publish Sound Tracks
    * Logged in users will be allowed to upload songs 
+   * Logged in users will be allowed to edit titles uploaded songs
+## 4. Play-bar
+   * Play-bar will continuously play regardless of path
 ## 5. Comments
    * Logged in users can comment on songs they like     
    * Logged in users can edit their comments
