@@ -5,17 +5,19 @@
    * Users can sign up, sign in, log out
    * Users can use a demo login to try the side  
    * Demo users can not use certain features (commenting, liking, listen to full track)
-## 3. Publish Sound Tracks
+## 3. Sound Tracks
    * Logged in users will be allowed to upload songs 
    * Logged in users will be allowed to edit titles uploaded songs
+   * Logged in user will be able to delete uploaded songs.
 ## 4. Play-bar
    * Play-bar will continuously play regardless of path
-## 5. Comments
+## 5. Dashboard and Profile
+   * Registered users have a public profile of their produced soundtracks
+   * Registered users will be able to update their profile with songs of their choosing
+##6. Comments
    * Logged in users can comment on songs they like     
    * Logged in users can edit their comments
    * Logged in users can remove their comments
-## 6. Dashboard and Profile
-   * Users have a public profile of their produced soundtracks
 ## 7. Production README
    * Brief explanation of what the app is and does
    * How to start development environment
