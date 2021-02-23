@@ -43,11 +43,20 @@
 | createdAt   | DATE      | not null              |
 | updatedAt   | DATE      | not null              |
 
-# Playlist Table
+# Playlists Table
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
 | id          | SERIAL    | not null, primary key |
 | title       | STRING    | not null              |
 | songId      | INT       | not null, foreignKey  |
+| createdAt   | DATE      | not null              |
+| updatedAt   | DATE      | not null              |
+
+# Playlist_Songs Table
+| Column Name | Data Type | Details               |
+|-------------|-----------|-----------------------|
+| id          | SERIAL    | not null, primary key |
+| songId      | INT       | not null, foreignKey  |
+| playlistId  | INT       | not null, foreignKey  |
 | createdAt   | DATE      | not null              |
 | updatedAt   | DATE      | not null              |
