@@ -4,7 +4,7 @@
 | Column Name  | Data Type   | Details               |
 |--------------|-------------|-----------------------|
 | id           | SERIAL      | not null, primary key |
-| displayName  | STRING(25)  | not null, unique      |
+| username     | STRING(25)  | not null, unique      |
 | email        | STRING(50)  | not null, unique      |
 | password     | STRING(50)  | not null              |
 | profileImage | STRING(100) |                       |
